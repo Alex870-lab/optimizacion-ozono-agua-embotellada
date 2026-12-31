@@ -73,5 +73,5 @@ Durante la revisión técnica del proyecto en hoja de cálculo se detectaron y c
 ## 👤 Autor
 
 **David Alexander Robles Pineda**  
-Ingeniero Bioquímico | Especialidad en Inocuidad y Tecnología de los Alimentos | Maestría en Ciencia de Datos para Negocios  
+Ingeniero Bioquímico | Especialidad en Inocuidad y Tecnología de los Alimentos | Lic. en Negocios y Transformación Digital  
 📍 Culiacán, Sinaloa, México
